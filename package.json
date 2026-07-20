@@ -1,0 +1,41 @@
+{
+  "name": "blocket-mcp",
+  "version": "0.1.0",
+  "description": "MCP server wrapping BlocketAPI (blocket-api.se) for searching Swedish classifieds",
+  "type": "module",
+  "bin": {
+    "blocket-mcp": "./build/index.js"
+  },
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts",
+    "smoke-test": "tsx src/scripts/smokeTest.ts",
+    "clean": "rm -rf build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "blocket",
+    "sweden",
+    "classifieds"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "build",
+    "README.md"
+  ]
+}
